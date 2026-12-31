@@ -38,6 +38,7 @@ button:active{transform:scale(.97)}button:disabled{opacity:.35;cursor:default}bu
 @media(max-height:620px){#i2{font-size:16px}h1,.big{font-size:30px}}
 @media(max-height:560px){#draw{padding-bottom:max(12px,env(safe-area-inset-bottom))}#hint{top:min(calc(47.5% + min(46vw,31vh,340px) + 12px),calc(100% - max(12px,env(safe-area-inset-bottom)) - 82px))}}
 /* the rating stays a surprise until the end */#lvb{display:none!important}
+.crow{flex-wrap:nowrap;gap:10px}.crow .stars{gap:3px;flex:none}.crow .stars span{width:22px;height:22px}#elv,#clv{font-size:14px;white-space:nowrap}
 @media(prefers-reduced-motion:reduce){.f{transform:none}#lvn.pop,.stars .full{animation:none}}
 /* room for the host badge, bottom right */body.nf #intro,body.nf #draw{padding-bottom:72px}body.nf #end,body.nf #catalog{padding-bottom:64px}@media(max-width:379px){#lvn{font-size:20px!important}}</style></head><body>
 <canvas id="c" aria-label="Milje nad morem"></canvas>
@@ -49,4 +50,4 @@ button:active{transform:scale(.97)}button:disabled{opacity:.35;cursor:default}bu
 <div id="end" class="layer f"><div class="big" data-t="hny"></div><p id="wish"></p><div class="crow"><div id="est" class="stars"></div><p id="elv"></p></div><form id="form"><input id="nick" maxlength="24" autocomplete="nickname"><button id="hang"></button><button id="hangan" type="button" class="lnk" data-t="hangan"></button></form><p id="msg" aria-live="polite"></p><button id="cat" data-t="cat"></button><button id="again" class="lnk" data-t="again"></button></div>
 <div id="catalog" class="layer f"><div id="cinfo"><div class="big" id="cname" aria-live="polite"></div><div class="crow"><div id="cst" class="stars"></div><p id="clv"></p></div></div><div id="cnav"><button id="prev" class="ghost ar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><p id="cnt"></p><button id="next" class="ghost ar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div><p id="demo" data-t="demo"></p><button id="back" class="lnk" data-t="back"></button></div>
 <div id="tag"></div>
-<script src="milje.js"></script></body></html>
+<script src="milje.js?v=2"></script></body></html>
